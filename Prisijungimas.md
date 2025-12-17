@@ -6,5 +6,3 @@ Yra du būdai, kaip prisijungti prie „Raspberry Pi“
 4. Jei vis dėlto prašoma prisijungimo, kreipkitės į sistemų administratorių.
 ## SSH prieiga
 Naudokite tuos pačius prisijungimo duomenis, kaip ir fizinės prieigos atveju.
-## Laikų pakeitimas
-Norint pakeisti skambučio pranešimų laikus, būtina koreguoti konfigūracijos failą „skambuciuLaikai.txt“ ir spustelėti programoje mygtuką „Išsaugoti”. Šis failas yra atsakingas už skambučio veikimo laiko nustatymus.
